@@ -9,12 +9,12 @@ This project analyzes Uber ride booking data using MySQL and Microsoft Power BI 
 - SQL: Data querying, filtering, aggregation, and analysis.
 - Microsoft Power BI: Interactive dashboard creation and visualization.
 -SQL concepts used:
-  SELECT and WHERE
-  GROUP BY and ORDER BY
-  COUNT(), SUM(), and AVG()
-  CASE statements
-  Aggregate functions
-  Conditional analysis
+  SELECT and WHERE,
+  GROUP BY and ORDER BY,
+  COUNT(), SUM(), and AVG(),
+  CASE statements,
+  Aggregate functions ,
+  Conditional analysis.
 
 ## Key Performance Indicators
 - Total Bookings
