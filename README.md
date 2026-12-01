@@ -8,7 +8,7 @@ This project analyzes Uber ride booking data using MySQL and Microsoft Power BI 
 Ride-hailing businesses need to understand booking performance, revenue generation, customer preferences, and cancellation patterns to improve operational efficiency and customer experience.This project analyzes ride booking data to identify important trends and provide insights that can support better business decisions.
 
 ## Tools Used
-- MySQL: Database management and data analysis
+- MySQL: Database management and data analysis.
 - SQL: Data querying, filtering, aggregation, and analysis.
   SQL concepts used:
   SELECT and WHERE,
@@ -34,7 +34,7 @@ Ride-hailing businesses need to understand booking performance, revenue generati
 - Analyzed booking statuses and cancellations.
 - Visualized driver rating distribution.
 - Created interactive dashboard filters.
-    - Users can explore the dashboard using: Date,Vehicle Type,Payment Method
+    - Users can explore the dashboard using: Date,Vehicle Type,Payment Method.
 
 ## Key Findings
 - Total Bookings: Approximately 149K
